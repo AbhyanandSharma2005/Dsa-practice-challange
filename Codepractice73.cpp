@@ -5,3 +5,5 @@ public:
         ll ab, bc, ac, abc;
 
         ll countUglyNumbers(ll n, ll a, ll b, ll c) {
+                ll count = n/a + n/b + n/c;
+
