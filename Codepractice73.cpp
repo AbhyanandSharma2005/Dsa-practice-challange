@@ -29,6 +29,7 @@ public:
 
                 while(l <= r) {
                     ll mid = l + (r-l)/2;
+                    
                     ll count = countUglyNumbers(mid, a, b, c);
                     if (count >= n) {
                         result = mid;
