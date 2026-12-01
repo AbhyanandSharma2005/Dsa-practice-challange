@@ -22,6 +22,8 @@ public:
         ac = lcm(1LL * a, 1LL * c);
         abc = lcm(1LL * ab, 1LL * c);
 
+        ll l = 1;
+
 
 
 
