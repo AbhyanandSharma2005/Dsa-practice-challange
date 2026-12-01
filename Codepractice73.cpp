@@ -24,10 +24,19 @@ public:
 
         ll l = 1;
         ll r = 2e9;
-        
+
         ll result = 2e9;
 
-
-
-
+                while(l <= r) {
+                    ll mid = (l + r) / 2;
+                    ll count = countUglyNumbers(mid, a, b, c);
+                    if (count >= n) {
+                        result = mid;
+                        r = mid - 1;
+                    } else {
+                        l = mid + 1;
+                    }
+                }
+                return result;
+    }
 
