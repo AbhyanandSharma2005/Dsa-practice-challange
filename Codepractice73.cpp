@@ -23,6 +23,8 @@ public:
         abc = lcm(1LL * ab, 1LL * c);
 
         ll l = 1;
+        ll r = 2e9;
+
 
 
 
