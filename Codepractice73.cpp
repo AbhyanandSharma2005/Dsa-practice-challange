@@ -18,6 +18,7 @@ public:
 
     int nthUglyNumber(int n, int a, int b, int c) {
         ab = lcm(1LL * a, 1LL * b);
+        bc = lcm(1LL * b, 1LL * c);
 
 
 
