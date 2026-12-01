@@ -13,6 +13,8 @@ public:
 
                     count += n/abc;
 
+                    return count;
+
 
 
 
