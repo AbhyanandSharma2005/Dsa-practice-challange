@@ -24,6 +24,8 @@ public:
 
         ll l = 1;
         ll r = 2e9;
+        
+        ll result = 2e9;
 
 
 
