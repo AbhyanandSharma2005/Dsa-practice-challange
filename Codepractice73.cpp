@@ -4,4 +4,4 @@ public:
 
         ll ab, bc, ac, abc;
 
-        
+            ll countUglyNumbers(ll n, ll a, ll b, ll c) {
