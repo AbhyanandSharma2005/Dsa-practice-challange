@@ -28,7 +28,7 @@ public:
         ll result = 2e9;
 
                 while(l <= r) {
-                    ll mid = (l + r) / 2;
+                    
                     ll count = countUglyNumbers(mid, a, b, c);
                     if (count >= n) {
                         result = mid;
