@@ -7,3 +7,6 @@ public:
         ll countUglyNumbers(ll n, ll a, ll b, ll c) {
             ll count = n/a + n/b + n/c;
 
+                    count -= n/ab;
+
+
