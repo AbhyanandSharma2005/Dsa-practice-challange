@@ -11,6 +11,9 @@ public:
                     count -= n/bc;
                     count -= n/ac;
 
+                    count += n/abc;
+
+
 
 
 
