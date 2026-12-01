@@ -31,7 +31,6 @@ public:
                     ll mid = l + (r-l)/2;
 
                     if(countUglyNumbers(mid, a, b, c) >= n) {
-                    if (count >= n) {
                         result = mid;
                         r = mid - 1;
                     } else {
