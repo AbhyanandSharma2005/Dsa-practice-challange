@@ -8,5 +8,7 @@ public:
             ll count = n/a + n/b + n/c;
 
                     count -= n/ab;
+                    count -= n/bc;
+
 
 
